@@ -3,4 +3,4 @@ It's very cloudy today~
 
 # Linux
 ## command
-+ netstat
++ [netstat](linux/command/netstat.md)
