@@ -7,3 +7,4 @@ It's very cloudy today~
 + user
     + [user_group](https://github.com/Cloud-ER/weather-condition/blob/main/linux/user/user_group.md)
     + [permission](https://github.com/Cloud-ER/weather-condition/blob/main/linux/user/permission.md)
+    + [PAM](https://github.com/Cloud-ER/weather-condition/blob/main/linux/user/PAM.pdf)
